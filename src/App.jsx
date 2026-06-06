@@ -1,3 +1,4 @@
+import note from "./assets/note.webp";
 import React, { useState } from 'react'
 
 const App = () => {
@@ -58,7 +59,7 @@ const App = () => {
       <div className='flex flex-wrap  max-sm:p-7 gap-5 max-sm:gap-3 max-sm:justify-center pl-16 overflow-auto  '>
         {
           task.map((e,i)=>{
-            return <div key={i} className='max-sm:h-55 max-sm:w-38 h-70 w-50 rounded text-black bg-[url("https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png")] pt-5.5 bg-cover flex flex-col gap-1'>
+            return <div key={i} className='max-sm:h-55 max-sm:w-38 h-70 w-50 rounded text-black bg- pt-5.5 bg-cover flex flex-col gap-1'     style={{ backgroundImage: `url(${note})` }}>
    <h1 className='w-full text-center font-bold text-2xl ' >{e.titel}</h1>
 <p className='w-full p-2 text-gray-900 '>{e.text}</p>
 <div className='w-full mt-auto flex justify-center pb-3'>
